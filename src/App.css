@@ -1,0 +1,16 @@
+.app-container {min-height: 100vh;background: linear-gradient(135deg,#1e293b 0%,#3b82f6 50%,#7c3aed 100%);}
+::-webkit-scrollbar {width: 8px;}
+::-webkit-scrollbar-track {background: rgba(255,255,255,0.1);}
+::-webkit-scrollbar-thumb {background: rgba(59,130,246,0.8);border-radius: 4px;}
+::-webkit-scrollbar-thumb:hover {background: rgba(59,130,246,1);}
+@keyframes pulse {0%,100% {opacity: 1;} 50% {opacity: 0.5;}}
+.animate-pulse {animation: pulse 2s cubic-bezier(0.4,0,0.6,1) infinite;}
+button:focus-visible,input:focus-visible {outline: 2px solid #3b82f6;outline-offset: 2px;}
+@keyframes spin {from {transform: rotate(0deg);} to {transform: rotate(360deg);}}
+.animate-spin {animation: spin 1s linear infinite;}
+.hover-lift {transition: transform 0.2s ease-in-out;}
+.hover-lift:hover {transform: translateY(-2px);}
+.glass {background: rgba(255,255,255,0.1);backdrop-filter: blur(10px);border: 1px solid rgba(255,255,255,0.2);}
+.gradient-text {background: linear-gradient(135deg,#3b82f6,#7c3aed);-webkit-background-clip: text;-webkit-text-fill-color: transparent;background-clip: text;}
+.btn-primary {background: linear-gradient(135deg,#3b82f6,#2563eb);transition: all 0.3s ease;}
+.btn-primary:hover {background: linear-gradient(135deg,#2563eb,#1d4ed8);transform: translateY(-1px);box-shadow: 0 10px 25px rgba(59,130,246,0.3);}
